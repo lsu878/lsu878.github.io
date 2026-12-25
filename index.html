@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>lsu878 · Windows 데스크톱 도구</title>
+<meta name="description" content="lsu878이 만든 Windows 데스크톱 도구와 프로그램별 개인정보처리방침을 확인하세요.">
+<style>
+:root{--bg:#f6f7f9;--fg:#172333;--muted:#536174;--line:#d9dfe6;--panel:white;--blue:#1d56b7;--art:#122e52;--mint:#78e4ce}
+@media(prefers-color-scheme:dark){:root{--bg:#0c121b;--fg:#f2f6fc;--muted:#adbbcc;--line:#2b3949;--panel:#151e2b;--blue:#95c0ff;--art:#102b4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all}
+header,main,footer{width:min(1040px,88%);margin:auto}
+header,footer,.brand,a{display:flex;align-items:center}
+header,footer{justify-content:space-between;color:var(--muted);font-size:.88rem}
+header{padding:26px 0;border-bottom:1px solid var(--line)}
+.brand{gap:11px;font-size:1.25rem;letter-spacing:-.04em;color:var(--fg)}
+.brand svg{width:32px;height:32px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,5.2vw,3.8rem);line-height:1.19;letter-spacing:-.055em;margin:clamp(48px,8vw,90px) 0 40px}
+h1 span{color:var(--blue)}
+article{display:grid;grid-template-columns:44% 1fr;background:var(--panel);border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-bottom:30px}
+.art{background:var(--art);display:grid;place-items:center;overflow:hidden}
+.art svg{width:100%;height:100%;max-height:410px}
+.copy{padding:clamp(26px,5vw,60px);align-self:center}
+small{font:600 .8rem system-ui;color:var(--blue);letter-spacing:.04em}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.25;letter-spacing:-.04em;margin:12px 0 17px}
+p{color:var(--muted);line-height:1.85}
+nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px}
+a{color:var(--blue);font-weight:650;text-decoration:none;gap:12px;padding:6px 0;border-bottom:1px solid currentColor}
+a:hover{color:var(--fg)}a:focus-visible{outline:3px solid currentColor;outline-offset:6px}
+footer{padding:24px 0 38px;margin-top:56px;border-top:1px solid var(--line)}
+@media(max-width:720px){article{grid-template-columns:1fr}.art{height:clamp(190px,54vw,280px)}h1{margin-bottom:30px}header{padding:20px 0}footer{margin-top:38px}}
+</style>
+</head>
+<body>
+<header><strong class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#205ac0"/><path d="m8 11 6 5-6 5m9 0h7" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>lsu878</strong><span>개인 개발자</span></header>
+<main>
+<h1>매일 쓰는 PC를 위한<br><span>작은 도구들</span></h1>
+<!-- 프로그램별로 article을 추가하고 nav에 소개, 지원, 개인정보처리방침 링크를 배치합니다. -->
+<article>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 460 360" fill="none">
+<defs><radialGradient id="light"><stop stop-color="#285a9f"/><stop offset="1" stop-color="#122e52" stop-opacity="0"/></radialGradient></defs>
+<circle cx="230" cy="180" r="223" fill="url(#light)"/>
+<g stroke="#94c2ff" stroke-opacity=".34"><circle cx="230" cy="180" r="112"/><circle cx="230" cy="180" r="154" stroke-dasharray="2 7"/><ellipse cx="230" cy="180" rx="210" ry="82" transform="rotate(-28 230 180)"/></g>
+<circle cx="230" cy="180" r="80" fill="#12355e" stroke="#5280b5"/>
+<circle cx="230" cy="180" r="68" stroke="#38577c" stroke-width="7"/>
+<circle cx="230" cy="180" r="68" stroke="var(--mint)" stroke-width="7" stroke-dasharray="340 430" stroke-linecap="round" transform="rotate(-90 230 180)"/>
+<rect x="198" y="165" width="60" height="30" rx="7" stroke="white" stroke-width="3"/>
+<path d="M265 175v10" stroke="white" stroke-width="4" stroke-linecap="round"/>
+<rect x="204" y="171" width="38" height="18" rx="3" fill="var(--mint)"/>
+<circle cx="142" cy="111" r="7" fill="#9ccaff"/><circle cx="333" cy="224" r="5" fill="white"/><circle cx="395" cy="58" r="10" fill="var(--mint)"/><circle cx="63" cy="301" r="5" fill="#9ccaff"/>
+</svg>
+</div>
+<div class="copy">
+<small>Windows 11 · x64</small>
+<h2>Orbit Desk Tools</h2>
+<p>무선 마우스, 키보드, 헤드셋의 배터리 잔량과 충전 상태를 한눈에 확인하세요. 지원되는 USB HID 및 Bluetooth 장치를 자동으로 찾고, 작업 중에도 위젯으로 잔량을 보여 줍니다.</p>
+<nav aria-label="Orbit Desk Tools 문서"><a href="./orbit/privacy/">개인정보처리방침 <span aria-hidden="true">→</span></a></nav>
+</div>
+</article>
+</main>
+<footer><span>© lsu878</span><span>Windows 데스크톱 도구</span></footer>
+</body>
+</html>
